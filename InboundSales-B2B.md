@@ -1,0 +1,1 @@
+[InboundSales B2B](https://es.drvsistemas.com/blog/2021/02/22/inbound-sales-como-estrategia-de-generacion-de-leads/)
